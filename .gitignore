@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Ada / GNAT
+obj/
+*.ali
+*.o
+main
+main.exe
+b__*.ad?
+
+# Go
+*.exe
+/practicas/canales/sushi/sushi
+
+# Instaladores y archivos pesados
+*.tar.gz
+*.zip
+
+# Editor / sistema
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,9 @@
+project mesas is
+
+   -- Carpeta donde están tus fuentes Ada
+   for Source_Dirs use ("src");
+
+   -- Programa principal
+   for Main use ("main.adb");
+
+end Mesas;
